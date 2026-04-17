@@ -1,0 +1,185 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --font-display: "Space Grotesk";
+    --font-body: "General Sans";
+    --font-mono: "JetBrains Mono";
+    --radius: 0rem;
+
+    --background: 0.08 0 0;
+    --foreground: 0.95 0 0;
+    --card: 0.12 0 0;
+    --card-foreground: 0.95 0 0;
+    --popover: 0.12 0 0;
+    --popover-foreground: 0.95 0 0;
+
+    --primary: 0.95 0 0;
+    --primary-foreground: 0.08 0 0;
+
+    --secondary: 0.2 0 0;
+    --secondary-foreground: 0.9 0 0;
+    --muted: 0.2 0 0;
+    --muted-foreground: 0.6 0 0;
+
+    --accent: 0.65 0.18 70;
+    --accent-foreground: 0.08 0 0;
+
+    --destructive: 0.55 0.22 25;
+    --destructive-foreground: 0.95 0 0;
+
+    --border: 0.2 0 0;
+    --input: 0.2 0 0;
+    --ring: 0.65 0.18 70;
+
+    --chart-1: 0.65 0.18 70;
+    --chart-2: 0.75 0.15 190;
+    --chart-3: 0.7 0.16 145;
+    --chart-4: 0.6 0.2 25;
+    --chart-5: 0.72 0.17 55;
+
+    --sidebar: 0.1 0 0;
+    --sidebar-foreground: 0.92 0 0;
+    --sidebar-primary: 0.65 0.18 70;
+    --sidebar-primary-foreground: 0.08 0 0;
+    --sidebar-accent: 0.18 0 0;
+    --sidebar-accent-foreground: 0.85 0 0;
+    --sidebar-border: 0.18 0 0;
+    --sidebar-ring: 0.65 0.18 70;
+
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-cinematic: all 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  }
+
+  .dark {
+    --background: 0.08 0 0;
+    --foreground: 0.95 0 0;
+    --card: 0.12 0 0;
+    --card-foreground: 0.95 0 0;
+    --popover: 0.12 0 0;
+    --popover-foreground: 0.95 0 0;
+
+    --primary: 0.95 0 0;
+    --primary-foreground: 0.08 0 0;
+
+    --secondary: 0.2 0 0;
+    --secondary-foreground: 0.9 0 0;
+    --muted: 0.2 0 0;
+    --muted-foreground: 0.6 0 0;
+
+    --accent: 0.65 0.18 70;
+    --accent-foreground: 0.08 0 0;
+
+    --destructive: 0.55 0.22 25;
+    --destructive-foreground: 0.95 0 0;
+
+    --border: 0.2 0 0;
+    --input: 0.2 0 0;
+    --ring: 0.65 0.18 70;
+
+    --chart-1: 0.65 0.18 70;
+    --chart-2: 0.75 0.15 190;
+    --chart-3: 0.7 0.16 145;
+    --chart-4: 0.6 0.2 25;
+    --chart-5: 0.72 0.17 55;
+
+    --sidebar: 0.1 0 0;
+    --sidebar-foreground: 0.92 0 0;
+    --sidebar-primary: 0.65 0.18 70;
+    --sidebar-primary-foreground: 0.08 0 0;
+    --sidebar-accent: 0.18 0 0;
+    --sidebar-accent-foreground: 0.85 0 0;
+    --sidebar-border: 0.18 0 0;
+    --sidebar-ring: 0.65 0.18 70;
+  }
+
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-body antialiased;
+  }
+}
+
+@font-face {
+  font-family: "Space Grotesk";
+  src: url("/assets/fonts/SpaceGrotesk.woff2") format("woff2");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "General Sans";
+  src: url("/assets/fonts/GeneralSans.woff2") format("woff2");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "JetBrains Mono";
+  src: url("/assets/fonts/JetBrainsMono.woff2") format("woff2");
+  font-display: swap;
+}
+
+@layer utilities {
+  .transition-smooth {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .transition-cinematic {
+    transition: all 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  }
+
+  .text-hero {
+    @apply text-5xl md:text-7xl font-bold tracking-tight;
+  }
+
+  .text-headline {
+    @apply text-3xl md:text-5xl font-bold tracking-tight;
+  }
+
+  .text-section-label {
+    @apply text-sm font-semibold tracking-widest uppercase;
+  }
+
+  .accent-glow {
+    @apply text-accent shadow-lg;
+  }
+
+  .card-elevated {
+    @apply bg-card border border-border;
+  }
+
+  .section-spacing {
+    @apply py-20 md:py-32;
+  }
+}
+
+@keyframes scroll-x {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -200% center;
+  }
+  100% {
+    background-position: 200% center;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

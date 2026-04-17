@@ -1,0 +1,24 @@
+{
+  "overview": "A cinematic, interactive sales deck for Mall of America — designed to close leasing deals, sponsorships, and event bookings. Premium Apple/Tesla-inspired experience with scroll-triggered storytelling, video-first sections, and non-linear navigation.",
+  "features": [
+    "Full-screen cinematic video hero with animated headline",
+    "7 narrative sections with distinct visual identities",
+    "Floating dot navigation with smooth scroll transitions",
+    "Animated stat counters and data visualization",
+    "Expandable attraction cards with overlay video",
+    "Events carousel with business-type filter",
+    "Conversion CTA section with contact forms",
+    "Scroll-triggered reveals and parallax effects"
+  ],
+  "category": "showcase",
+  "tags": [
+    "mall-of-america",
+    "sales-deck",
+    "interactive",
+    "cinematic",
+    "real-estate",
+    "sponsorship",
+    "events"
+  ],
+  "last_updated": "2026-04-17T14:49:12.883Z"
+}
